@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجموعة أدوات الذكاء الاصطناعي</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="main-title">
+                <i class="fas fa-robot"></i>
+                مجموعة أدوات الذكاء الاصطناعي
+            </h1>
+            <p class="subtitle">اكتشف أفضل أدوات الذكاء الاصطناعي لتحسين إنتاجيتك وإبداعك</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- قسم المساعدة والدعم النفسي -->
+            <section class="category-section">
+                <h2 class="category-title">
+                    <i class="fas fa-heart"></i>
+                    المساعدة والدعم النفسي
+                </h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="chatgpt_icon.png" alt="ChatGPT">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">ChatGPT</h3>
+                            <p class="tool-description">للإجابة عن أي سؤال وتشخيص الحالة النفسية والمساعدة في حل المشاكل اليومية</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://chat.openai.com')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('chatgpt')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم المهام اليومية والإنتاجية -->
+            <section class="category-section">
+                <h2 class="category-title">
+                    <i class="fas fa-tasks"></i>
+                    المهام اليومية والإنتاجية
+                </h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="manus_ai_icon.png" alt="Manus AI">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">Manus AI</h3>
+                            <p class="tool-description">أداة ذكاء اصطناعي شاملة للقيام بالمهام اليومية وتنظيم الأعمال وزيادة الإنتاجية</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://manus.im')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('manus')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم التعليم والدراسة -->
+            <section class="category-section">
+                <h2 class="category-title">
+                    <i class="fas fa-graduation-cap"></i>
+                    التعليم والدراسة
+                </h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="notebooklm_icon.png" alt="NotebookLM">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">NotebookLM</h3>
+                            <p class="tool-description">أداة مفيدة للطلاب لتلخيص الدروس وتوليد البودكاست التعليمي وتنظيم المعلومات</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://notebooklm.google.com')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('notebooklm')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم البرمجة والتطوير -->
+            <section class="category-section">
+                <h2 class="category-title">
+                    <i class="fas fa-code"></i>
+                    البرمجة والتطوير
+                </h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="claude_icon.png" alt="Claude">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">Claude</h3>
+                            <p class="tool-description">أداة ذكاء اصطناعي مفيدة للمبرمجين لتصحيح الأكواد وكتابة البرامج وحل المشاكل التقنية</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://claude.ai')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('claude')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="github_copilot_icon.png" alt="GitHub Copilot">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">GitHub Copilot</h3>
+                            <p class="tool-description">مساعد البرمجة الذكي الذي يساعد في كتابة الكود وإكمال الوظائف تلقائياً</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://github.com/features/copilot')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('copilot')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم البحث والكتابة -->
+            <section class="category-section">
+                <h2 class="category-title">
+                    <i class="fas fa-pen-fancy"></i>
+                    البحث والكتابة
+                </h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="gemini_icon.jpg" alt="Gemini">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">Gemini</h3>
+                            <p class="tool-description">أداة قوية لكتابة البحوث والمقالات العلمية وتحليل المعلومات المعقدة</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://gemini.google.com')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('gemini')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="grammarly_icon.png" alt="Grammarly">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">Grammarly</h3>
+                            <p class="tool-description">أداة تصحيح النصوص والكتابة التي تساعد في تحسين جودة المحتوى المكتوب</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://grammarly.com')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('grammarly')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="jasper_icon.jpg" alt="Jasper">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">Jasper</h3>
+                            <p class="tool-description">أداة كتابة المحتوى التسويقي والإبداعي باستخدام الذكاء الاصطناعي</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://jasper.ai')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('jasper')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم الإبداع والتصميم -->
+            <section class="category-section">
+                <h2 class="category-title">
+                    <i class="fas fa-palette"></i>
+                    الإبداع والتصميم
+                </h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="midjourney_icon.png" alt="Midjourney">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">Midjourney</h3>
+                            <p class="tool-description">أداة توليد الصور الفنية والإبداعية باستخدام الذكاء الاصطناعي</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://midjourney.com')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('midjourney')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <img src="runway_icon.png" alt="Runway">
+                        </div>
+                        <div class="tool-content">
+                            <h3 class="tool-name">Runway</h3>
+                            <p class="tool-description">أداة تحرير الفيديو والمحتوى المرئي باستخدام تقنيات الذكاء الاصطناعي المتقدمة</p>
+                            <div class="tool-actions">
+                                <button class="btn btn-primary" onclick="openTool('https://runwayml.com')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    دخول مباشر
+                                </button>
+                                <button class="btn btn-secondary" onclick="showDemo('runway')">
+                                    <i class="fas fa-play"></i>
+                                    عرض توضيحي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 مجموعة أدوات الذكاء الاصطناعي. جميع الحقوق محفوظة.</p>
+            <p>تم تطويره لمساعدتك في اكتشاف أفضل أدوات الذكاء الاصطناعي</p>
+			<p>by zirxis</p>
+        </div>
+    </footer>
+
+    <!-- نافذة العرض التوضيحي -->
+    <div id="demoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDemo()">&times;</span>
+            <div id="demoContent">
+                <!-- سيتم ملء المحتوى بواسطة JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
